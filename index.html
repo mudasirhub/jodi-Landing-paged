@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#faf6f0">
+<meta name="description" content="Jodiwala is a place to look for a life partner at your own pace, without giving up your privacy or your say.">
+<title>Jodiwala | Matrimony on your terms</title>
+<style>
+:root{color-scheme:light;--ivory:#faf6f0;--burgundy:#5c1a2a;--wine:#7a263b;--blush:#f6ecef;--ink:#334155;--edge:#5c1a2a20;--serif:Georgia,Cambria,serif;--shadow:0 10px 30px #5c1a2a0b,inset 0 2px 2px #fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#f3ece1;color:var(--ink);font:1rem/1.6 system-ui,sans-serif}
+a{color:inherit}
+:focus-visible{outline:3px solid #a3425a;outline-offset:4px}
+.shell{max-width:72rem;margin:auto;background:var(--ivory);box-shadow:0 20px 70px #5c1a2a14}
+.wrap{padding-inline:clamp(1.25rem,4vw,3rem)}
+header,footer{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+header{padding-block:1rem;border-bottom:1px solid var(--edge)}
+.brand{display:inline-flex;align-items:center;gap:.65rem;font:bold 1.8rem/1 var(--serif);color:var(--burgundy);text-decoration:none}
+.mark{display:grid;place-items:center;width:2.25rem;height:2.25rem;border-radius:13px;background:var(--burgundy);color:#fff;font-size:1.25rem}
+nav,.actions{display:flex;align-items:center;gap:.75rem;flex-wrap:wrap}
+nav{font-size:.88rem;font-weight:750;color:var(--burgundy)}
+nav>a:not(.button){display:inline-flex;align-items:center;min-height:44px}
+.button{display:inline-flex;align-items:center;justify-content:center;gap:.65rem;min-height:48px;padding:.55rem 1.15rem;border-radius:99px;border:1px solid var(--edge);font-size:.9rem;font-weight:750;line-height:1.2;text-decoration:none;color:var(--burgundy);background:#fff;box-shadow:var(--shadow)}
+.button:hover{background:var(--blush)}
+.button.primary{background:var(--burgundy);color:#fff;border-color:transparent;box-shadow:0 7px 16px #5c1a2a33,inset 0 1px 1px #ffffff35}
+.button.primary:hover{background:var(--wine)}
+.hero{display:grid;align-items:center;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:clamp(1.7rem,4vw,3.2rem);padding-block:clamp(3rem,7vw,5.2rem)}
+.kicker{margin:0;color:var(--burgundy);font-size:.72rem;font-weight:800;letter-spacing:.19em;text-transform:uppercase}
+h1,h2,h3,.tagline,.end-title{color:var(--burgundy);font-family:var(--serif)}
+h1{max-width:11ch;margin:.9rem 0 0;font-size:clamp(2.9rem,8vw,6.6rem);letter-spacing:-.065em;line-height:.94;text-wrap:balance}
+.tagline{margin:1rem 0;color:var(--wine);font-weight:600;font-size:clamp(1.85rem,4vw,3.1rem);line-height:1.08}
+.intro{max-width:42ch;margin:1.25rem 0 1.7rem;font-size:1.05rem}
+.art{width:100%;max-width:29rem;margin:0 auto;padding:clamp(1rem,3vw,1.7rem);border-radius:2rem;background:radial-gradient(ellipse at 15% 85%,#8c3b50,transparent 65%),radial-gradient(ellipse at 90% 15%,#763043,transparent 55%),var(--burgundy);color:#fff;box-shadow:0 16px 40px #5c1a2a24}
+.art .kicker{color:var(--blush);font-size:.65rem}
+.art svg{display:block;width:100%;max-width:20rem;margin:.25rem auto}
+.art-notes{display:grid;grid-template-columns:1fr 1fr;gap:.65rem;font-size:.81rem;font-weight:650}
+.art-notes span{padding:.75rem;border:1px solid #ffffff45;border-radius:1rem;background:#ffffff17}
+section:not(.hero){padding-block:3rem}
+h2{margin:.35rem 0 1.25rem;font-size:clamp(2rem,5vw,3.25rem);letter-spacing:-.04em;line-height:1.05}
+#journey{background:#ffffff85;border-block:1px solid var(--edge)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;list-style:none;margin:0;padding:0}
+.card,details{padding:1.2rem;border:1px solid var(--edge);border-radius:1.25rem;background:#fff;box-shadow:var(--shadow)}
+.num{display:inline-block;padding:.2rem .65rem;border-radius:99px;background:var(--blush);color:var(--burgundy);font-size:.76rem;font-weight:800}
+h3{margin:.65rem 0 .25rem;font-size:1.55rem;line-height:1.1}
+.card p,details p{margin:.4rem 0;font-size:.93rem}
+.faq{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1fr);gap:1rem}
+details{padding:.55rem 1rem}
+details+details{margin-top:.6rem}
+summary{cursor:pointer;padding:.55rem 0;color:var(--burgundy);font-weight:750}
+footer{padding-block:2rem;background:var(--burgundy);color:var(--blush)}
+.end-title{margin:0;font-size:1.9rem;color:#fff;line-height:1.2}
+footer p+p{margin:.2rem 0 0}
+@media(max-width:720px){.hero,.steps,.faq{grid-template-columns:1fr}.hero{padding-block:2.8rem}}
+@media(max-width:420px){nav>a:not(.button){display:none}.art-notes{font-size:.75rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="shell" id="top">
+  <header class="wrap">
+    <a class="brand" href="#top"><span class="mark" aria-hidden="true">J</span> Jodiwala</a>
+    <nav aria-label="Main navigation">
+      <a href="#journey">How it works</a>
+      <a class="button" href="https://jodiwala.vercel.app/login">Log in</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero wrap" aria-labelledby="welcome">
+      <div>
+        <p class="kicker">Matrimony, on your terms</p>
+        <h1 id="welcome">Find your person.</h1>
+        <p class="tagline">Keep your own pace.</p>
+        <p class="intro">A place to look for a life partner without giving up your privacy or your say. Bring family into the conversation when you’re ready.</p>
+        <div class="actions">
+          <a class="button primary" href="https://jodiwala.vercel.app/">Open Jodiwala <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+      <div class="art">
+        <p class="kicker">The Jodiwala way</p>
+        <svg viewBox="0 0 320 190" fill="none" aria-hidden="true">
+          <path d="M42 151V94a61 61 0 0 1 122 0v57H42Z" fill="#fff3e8" fill-opacity=".14" stroke="#efdbe1" stroke-width="1.5"/>
+          <path d="M156 151V94a61 61 0 0 1 122 0v57H156Z" fill="#fff3e8" fill-opacity=".14" stroke="#efdbe1" stroke-width="1.5"/>
+          <path d="M160 120c-24-14-31-29-19-37 7-5 15-1 19 5 4-6 12-10 19-5 12 8 5 23-19 37Z" fill="#f5e1e6"/>
+          <path d="M65 169h190M17 117h20m-10-10v20m253-65h22m-11-11v22M160 16v18m-9-9h18" stroke="#f5e1e6" stroke-opacity=".75" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <div class="art-notes"><span>You choose who sees your photos.</span><span>Both people say yes before chat.</span></div>
+      </div>
+    </section>
+    <section class="wrap" id="journey" aria-labelledby="journey-heading">
+      <p class="kicker">How it works</p>
+      <h2 id="journey-heading">From a profile to a conversation</h2>
+      <ol class="steps">
+        <li class="card"><span class="num" aria-hidden="true">01</span><h3>Make it yours</h3><p>Create a profile that says more than what you do. Share the values and everyday details that matter to you.</p></li>
+        <li class="card"><span class="num" aria-hidden="true">02</span><h3>Find people worth knowing</h3><p>Use discovery and search to look beyond a biodata. Send interest when a profile feels right.</p></li>
+        <li class="card"><span class="num" aria-hidden="true">03</span><h3>Talk when it’s mutual</h3><p>A private conversation opens when you both say yes. Take it at a pace that feels right to you.</p></li>
+      </ol>
+    </section>
+    <section class="faq wrap" aria-labelledby="faq-heading">
+      <div><p class="kicker">Before you start</p><h2 id="faq-heading">Good to know</h2></div>
+      <div>
+        <details><summary>Who can see my photos?</summary><p>You decide who can view your photos using the privacy settings in the app.</p></details>
+        <details><summary>When can someone message me?</summary><p>Direct conversations start after both people agree to connect.</p></details>
+        <details><summary>Can my family be involved?</summary><p>You can ask family for advice and decide what to share. Your account and conversations are yours to manage.</p></details>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <div><p class="end-title">Start when you’re ready.</p><p>Jodiwala Matrimony</p></div>
+    <a class="button" href="https://jodiwala.vercel.app/auth">Get started <span aria-hidden="true">→</span></a>
+  </footer>
+</div>
+</body>
+</html>
