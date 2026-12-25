@@ -18,7 +18,8 @@ a{color:inherit}
 header,footer{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 header{padding-block:1rem;border-bottom:1px solid var(--edge)}
 .brand{display:inline-flex;align-items:center;gap:.65rem;font:bold 1.8rem/1 var(--serif);color:var(--burgundy);text-decoration:none}
-.mark{display:grid;place-items:center;width:2.25rem;height:2.25rem;border-radius:13px;background:var(--burgundy);color:#fff;font-size:1.25rem}
+.mark{position:relative;display:block;flex:none;width:2.25rem;height:2.25rem;overflow:hidden;border-radius:8px;background:#f3f2ed}
+.mark img{position:absolute;display:block;width:255%;max-width:none;height:auto;left:-77.5%;top:-51.6%}
 nav,.actions{display:flex;align-items:center;gap:.75rem;flex-wrap:wrap}
 nav{font-size:.88rem;font-weight:750;color:var(--burgundy)}
 nav>a:not(.button){display:inline-flex;align-items:center;min-height:44px}
@@ -60,7 +61,7 @@ footer p+p{margin:.2rem 0 0}
 <body>
 <div class="shell" id="top">
   <header class="wrap">
-    <a class="brand" href="#top"><span class="mark" aria-hidden="true">J</span> Jodiwala</a>
+    <a class="brand" href="#top"><span class="mark"><img src="./jodiwala-logo.webp" width="384" height="384" alt=""></span> Jodiwala</a>
     <nav aria-label="Main navigation">
       <a href="#journey">How it works</a>
       <a class="button" href="https://jodiwala.vercel.app/login">Log in</a>
